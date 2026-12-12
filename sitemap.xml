@@ -626,4 +626,11 @@
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://mauriziopiraino.it/check/" />
   </url>
+  <url>
+    <loc>https://mauriziopiraino.it/immobili/attico-gorno/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mauriziopiraino.it/immobili/attico-gorno/" />
+  </url>
 </urlset>
