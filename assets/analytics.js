@@ -261,11 +261,11 @@
   function addCookiePrefsLink() {
     var footer = document.querySelector('footer');
     if (!footer || document.getElementById('mp-cookie-prefs')) return;
-    var a = document.createElement('a');
+    var a = document.createElement('button');
+    a.type = 'button';
     a.id = 'mp-cookie-prefs';
-    a.href = '#';
     a.textContent = 'Preferenze cookie';
-    a.style.cssText = 'display:inline-block;margin:10px 0 0;font-size:12px;color:inherit;text-decoration:underline';
+    a.style.cssText = 'display:inline-block;margin:10px 0 0;padding:0;border:0;background:none;cursor:pointer;font:inherit;font-size:12px;color:inherit;text-decoration:underline';
     a.addEventListener('click', function (e) {
       e.preventDefault();
       try {

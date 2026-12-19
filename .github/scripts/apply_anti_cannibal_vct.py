@@ -201,9 +201,8 @@ def rewrite_guide(slug: str) -> None:
 <meta property="og:description" content="{desc}" />
 <meta property="og:url" content="{vct_url}" />
 <meta property="og:image" content="https://mauriziopiraino.it{stats['image']}" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261219">
 {schema}
 <style>
 {GUIDE_CSS}

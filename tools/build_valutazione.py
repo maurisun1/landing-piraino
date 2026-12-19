@@ -113,9 +113,8 @@ def build(city: dict) -> str:
 <meta property="og:locale" content="it_IT" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261219">
 <link rel="stylesheet" href="/assets/site-base.css?v=20260760" />
 <link rel="stylesheet" href="/assets/remax-brand.css?v=20260760" />
 <link rel="stylesheet" href="/assets/site-nav.css?v=20261009" />

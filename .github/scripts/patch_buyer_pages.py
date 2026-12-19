@@ -1100,9 +1100,8 @@ def build_head(cfg):
 <meta property="og:image" content="{img}" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="preload" as="image" href="{img}" fetchpriority="high" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261219">
 <script type="application/ld+json">{schema}</script>
 {get_styles()}
 <link rel="stylesheet" href="/assets/buyer-landing.css?v=20260715b" />

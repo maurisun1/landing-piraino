@@ -287,9 +287,8 @@ def build(lang: str) -> str:
 <script type="application/ld+json">
 {json.dumps(schema, ensure_ascii=False, indent=2)}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261219">
 <style>
 :root{{--black:#070707;--cream:#f6f1e9;--text:#222;--muted:#707070;--red:#dc1c2e;--red-dark:#b01828;--gold:#003da5;--line:rgba(0,0,0,.10);--radius:18px}}
 *{{box-sizing:border-box}}body{{margin:0;font-family:Inter,Arial,sans-serif;color:var(--text);background:var(--cream);line-height:1.6}}a{{color:inherit;text-decoration:none}}

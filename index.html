@@ -2,9 +2,11 @@
 <html lang="it">
 <head>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="/favicon.svg" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>Consulente acquirenti Milano | Maurizio Piraino</title>
   <meta name="description" content="Maurizio Piraino, consulente acquirenti e investitori a Milano. Property finding, analisi e tutela fino al rogito. RE/MAX." />
   <meta name="robots" content="index, follow" />
@@ -30,33 +32,77 @@
   {"@context": "https://schema.org", "@type": "WebSite", "name": "Maurizio Piraino", "url": "https://mauriziopiraino.it/", "inLanguage": "it-IT", "publisher": {"@id": "https://mauriziopiraino.it/#agent"}}
   </script>
   <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
   {
-  "@context": "https://schema.org",
-  "@type": "RealEstateAgent",
-  "@id": "https://mauriziopiraino.it/#agent",
-  "name": "Maurizio Piraino",
-  "url": "https://mauriziopiraino.it/",
-  "image": "https://mauriziopiraino.it/foto.jpg",
-  "telephone": "+393514581993",
-  "email": "maurizio.piraino@remax.it",
-  "address": {
+   "@type": "RealEstateAgent",
+   "@id": "https://mauriziopiraino.it/#agent",
+   "name": "Maurizio Piraino",
+   "url": "https://mauriziopiraino.it/",
+   "image": "https://mauriziopiraino.it/foto.jpg",
+   "telephone": "+393514581993",
+   "email": "info@mauriziopiraino.it",
+   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Milano",
     "addressRegion": "Lombardia",
     "postalCode": "20131",
     "addressCountry": "IT"
-  },
-  "worksFor": {
+   },
+   "founder": {
+    "@id": "https://mauriziopiraino.it/#person"
+   },
+   "parentOrganization": {
     "@type": "Organization",
     "name": "RE/MAX Associati Real Estate"
+   },
+   "areaServed": [
+    "Milano",
+    "Monza e Brianza",
+    "Bergamo",
+    "Brescia",
+    "Como",
+    "Varese",
+    "Lecco",
+    "Lodi",
+    "Pavia",
+    "Sondrio",
+    "Cremona",
+    "Mantova",
+    "Lombardia",
+    "Italia"
+   ],
+   "description": "Agente immobiliare affiliato RE/MAX: vendita, acquisto e investimenti. Base operativa a Milano e in Lombardia; con la rete RE/MAX, accompagnamento anche nel resto d'Italia.",
+   "sameAs": [
+    "https://www.instagram.com/mauriziopiraino.it/",
+    "https://www.facebook.com/profile.php?id=61595202181678",
+    "https://www.linkedin.com/in/maurizio-piraino-908364393/",
+    "https://www.remax.it/trova/agenti-agenzie/agente/maurizio-piraino"
+   ]
   },
-  "areaServed": ["Milano","Monza e Brianza","Bergamo","Brescia","Como","Varese","Lecco","Lodi","Pavia","Sondrio","Cremona","Mantova","Lombardia","Italia"],
-  "description": "Agente immobiliare affiliato RE/MAX: vendita, acquisto e investimenti. Base operativa a Milano e in Lombardia; con la rete RE/MAX, accompagnamento anche nel resto d'Italia.",
-  "sameAs": [
-    "https://www.instagram.com/mauriziopiraino.it",
-    "https://www.remax.it/trova/agenti-agenzie/agente/maurizio-piraino",
-    "https://www.linkedin.com/in/maurizio-piraino-908364393"
-  ]
+  {
+   "@type": "Person",
+   "@id": "https://mauriziopiraino.it/#person",
+   "name": "Maurizio Piraino",
+   "jobTitle": "Agente immobiliare",
+   "url": "https://mauriziopiraino.it/",
+   "image": "https://mauriziopiraino.it/foto.jpg",
+   "worksFor": {
+    "@id": "https://mauriziopiraino.it/#agent"
+   },
+   "memberOf": {
+    "@type": "Organization",
+    "name": "FIAIP"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/in/maurizio-piraino-908364393/",
+    "https://www.instagram.com/mauriziopiraino.it/",
+    "https://www.facebook.com/profile.php?id=61595202181678",
+    "https://www.remax.it/trova/agenti-agenzie/agente/maurizio-piraino"
+   ]
+  }
+ ]
 }
   </script>
     <script type="application/ld+json">
@@ -115,9 +161,8 @@
     ]
   }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261219">
   <style>
     :root {
       --black: #070707;
@@ -881,8 +926,7 @@
     }
   </style>
 <link rel="stylesheet" href="/assets/site.min.css?v=20261013" />
-<link rel="preload" as="image" href="/milano.jpg?v=20260927" fetchpriority="high" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://mauriziopiraino.it/#person","name":"Maurizio Piraino","jobTitle":"consulente immobiliare","url":"https://mauriziopiraino.it/","worksFor":{"@type":"Organization","name":"RE/MAX Associati"},"sameAs":["https://www.remax.it/trova/agenti-agenzie/agente/maurizio-piraino","https://www.instagram.com/mauriziopiraino.it","https://www.linkedin.com/in/maurizio-piraino-908364393"]}</script>
+<link rel="preload" as="image" href="/milano.webp?v=20261219" type="image/webp" fetchpriority="high" />
 </head>
 <body>
   <a class="skip-link" href="#main">Salta al contenuto</a>
@@ -942,9 +986,9 @@
               <summary class="lang-switcher-toggle" aria-label="Seleziona lingua"><svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="6" height="12" fill="#009246"/><rect x="6" width="6" height="12" fill="#fff"/><rect x="12" width="6" height="12" fill="#CE2B37"/></svg><span class="lang-code">IT</span><svg class="lang-switcher-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
               <div class="lang-switcher-menu" role="listbox">
               <span class="lang-option lang-option-active" aria-current="true" title="Italiano"><svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="6" height="12" fill="#009246"/><rect x="6" width="6" height="12" fill="#fff"/><rect x="12" width="6" height="12" fill="#CE2B37"/></svg><span class="lang-code">IT</span></span>
-              <a href="/en/" class="lang-option" hreflang="en" title="English"><svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#012169"/><path fill="#fff" d="M0 0l18 12M18 0L0 12" stroke="#fff" stroke-width="2.2"/><path fill="none" stroke="#C8102E" stroke-width="1.2" d="M0 0l18 12M18 0L0 12"/><path fill="#fff" d="M8 0h2v12H8zM0 5h18v2H0z"/><path fill="#C8102E" d="M9 0h1v12H9zM0 5.5h18v1H0z"/></svg><span class="lang-code">EN</span></a>
-              <a href="/de/" class="lang-option" hreflang="de" title="Deutsch"><svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="4" fill="#000"/><rect y="4" width="18" height="4" fill="#DD0000"/><rect y="8" width="18" height="4" fill="#FFCE00"/></svg><span class="lang-code">DE</span></a>
-              <a href="/fr/" class="lang-option" hreflang="fr" title="Français"><svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="6" height="12" fill="#002395"/><rect x="6" width="6" height="12" fill="#fff"/><rect x="12" width="6" height="12" fill="#ED2939"/></svg><span class="lang-code">FR</span></a>
+              <a href="/en/" class="lang-option" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#012169"/><path fill="#fff" d="M0 0l18 12M18 0L0 12" stroke="#fff" stroke-width="2.2"/><path fill="none" stroke="#C8102E" stroke-width="1.2" d="M0 0l18 12M18 0L0 12"/><path fill="#fff" d="M8 0h2v12H8zM0 5h18v2H0z"/><path fill="#C8102E" d="M9 0h1v12H9zM0 5.5h18v1H0z"/></svg><span class="lang-code">EN</span></a>
+              <a href="/de/" class="lang-option" hreflang="de" title="Deutsch" aria-label="Deutsch"><svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="4" fill="#000"/><rect y="4" width="18" height="4" fill="#DD0000"/><rect y="8" width="18" height="4" fill="#FFCE00"/></svg><span class="lang-code">DE</span></a>
+              <a href="/fr/" class="lang-option" hreflang="fr" title="Français" aria-label="Français"><svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="6" height="12" fill="#002395"/><rect x="6" width="6" height="12" fill="#fff"/><rect x="12" width="6" height="12" fill="#ED2939"/></svg><span class="lang-code">FR</span></a>
               </div>
             </details>
           </div>
@@ -956,7 +1000,7 @@
   </header>
   <div class="remax-stripe" aria-hidden="true"></div>
 </div><main id="main">
-    <section class="hero seller-form-section" id="contatto" style="--seller-city-bg: url('/milano.jpg?v=20260930'); --seller-city-bg-webp: url('/milano.webp?v=20260930')">
+    <section class="hero seller-form-section" id="contatto" style="--seller-city-bg: url('/milano.jpg?v=20260930'); --seller-city-bg-webp: url('/milano.webp?v=20261219')">
       <div class="container seller-form-layout">
         <div class="seller-form-aside reveal">
 <p class="hero-brand-mark reveal">Maurizio Piraino</p>
@@ -1155,7 +1199,7 @@
 
             <label>Superficie — <span id="mqShow">90 mq</span></label>
             <div class="slider-wrap">
-              <input type="range" min="20" max="300" step="5" value="90" id="mqR" oninput="onMqChange(this.value)" />
+              <input type="range" min="20" max="300" step="5" value="90" id="mqR" aria-label="Superficie in metri quadri" oninput="onMqChange(this.value)" />
               <span class="sv" id="mqV">90 mq</span>
             </div>
             <input type="hidden" name="superficie" id="mqVal" value="90 mq" />
@@ -1212,7 +1256,7 @@
 
     <section class="featured-listing" aria-label="Immobile in evidenza" style="background:#fff;padding:40px 0;border-bottom:1px solid rgba(0,0,0,.08)">
       <div class="container" style="display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between">
-        <a href="/immobili/attico-gorno/" style="flex:0 0 240px;max-width:100%;border-radius:12px;overflow:hidden;display:block"><img src="/immobili/attico-gorno/foto/terrazzo-vista.webp" alt="Terrazzo con vista montagne – attico in vendita a Gorno (BG)" loading="lazy" width="240" height="135" style="width:100%;height:auto;display:block"></a>
+        <a href="/immobili/attico-gorno/" style="flex:0 0 240px;max-width:100%;border-radius:12px;overflow:hidden;display:block"><img src="/immobili/attico-gorno/foto/terrazzo-vista-480.webp" srcset="/immobili/attico-gorno/foto/terrazzo-vista-480.webp 480w, /immobili/attico-gorno/foto/terrazzo-vista.webp 1600w" sizes="240px" alt="Terrazzo con vista montagne – attico in vendita a Gorno (BG)" loading="lazy" width="240" height="135" style="width:100%;height:auto;display:block"></a>
         <div style="flex:1 1 520px;min-width:0">
           <span style="display:inline-block;background:#dc1c2e;color:#fff;font-size:12px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:8px">★ In evidenza</span> <span style="font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#707070;margin-left:6px">Selezione Maurizio Piraino</span>
           <h2 style="margin:0 0 8px;color:#0c2749;font-size:clamp(22px,3vw,30px);line-height:1.2">Gorno (BG) – Attico ristrutturato con terrazzo di 40 m² vista montagne</h2>
@@ -1346,21 +1390,21 @@
           <div class="dmr-home-paths">
             <a class="dmr-home-path" href="https://dallamappaalrogito.it/vendere-terreno-edificabile/">
               <picture>
-                <source srcset="/assets/img/dmr/terreno.webp" type="image/webp" />
+                <source srcset="/assets/img/dmr/terreno-400.webp" type="image/webp" />
                 <img src="/assets/img/dmr/terreno.jpg" alt="Vista aerea di lotti in Lombardia" width="640" height="360" decoding="async" / loading="lazy">
               </picture>
               <span>Ho un terreno</span>
             </a>
             <a class="dmr-home-path" href="https://dallamappaalrogito.it/aree-edificabili-costruttori/">
               <picture>
-                <source srcset="/assets/img/dmr/aree.webp" type="image/webp" />
+                <source srcset="/assets/img/dmr/aree-400.webp" type="image/webp" />
                 <img src="/assets/img/dmr/aree.jpg" alt="Vista aerea di aree di sviluppo" width="640" height="360" decoding="async" / loading="lazy">
               </picture>
               <span>Cerco un&apos;area</span>
             </a>
             <a class="dmr-home-path" href="https://dallamappaalrogito.it/commercializzazione-nuove-costruzioni/">
               <picture>
-                <source srcset="/assets/img/dmr/cantiere.webp" type="image/webp" />
+                <source srcset="/assets/img/dmr/cantiere-400.webp" type="image/webp" />
                 <img src="/assets/img/dmr/cantiere.jpg" alt="Cantiere con gru" width="640" height="360" decoding="async" / loading="lazy">
               </picture>
               <span>Ho un cantiere</span>
@@ -1468,7 +1512,7 @@
 <p class="footer-geo-row"><a href="/privacy/">Privacy</a></p>
     </div>
     <div class="container fiaip-badge" style="display:flex;align-items:center;gap:12px;padding-top:12px;padding-bottom:16px;">
-      <img src="/assets/img/timbro-fiaip-480.webp" alt="Timbro associato FIAIP – Maurizio Angelo Piraino" width="80" height="80" loading="lazy" style="background:#fff;border-radius:50%;padding:3px;flex-shrink:0;">
+      <img src="/assets/img/timbro-fiaip-160.webp" alt="Timbro associato FIAIP – Maurizio Angelo Piraino" width="80" height="80" loading="lazy" style="background:#fff;border-radius:50%;padding:3px;flex-shrink:0;">
       <p style="margin:0;font-size:14px;line-height:1.4;">Associato FIAIP n. 37495<br>Federazione Italiana Agenti Immobiliari Professionali</p>
     </div>
 </footer>
@@ -1526,6 +1570,6 @@
   </div>
   <script src="/assets/seller-sticky.js?v=20260724" defer></script>
   <script src="/assets/site-nav.js?v=20261009" defer></script>
-  <script src="/assets/analytics.js?v=20261219" defer></script>
+  <script src="/assets/analytics.js?v=20261219b" defer></script>
 </body>
 </html>
