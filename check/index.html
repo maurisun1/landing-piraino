@@ -229,7 +229,7 @@ h3{margin:0 0 6px;font-size:18px}
       <div class="section-kicker">Prenota</div>
       <h2>Prenota il tuo sopralluogo</h2>
       <p>Ti richiamo entro 24 ore lavorative per fissare il giorno.</p>
-      <form class="lead-form" id="checkForm" action="https://formspree.io/f/mvzlgeqb" method="POST">
+      <form class="lead-form" id="checkForm" action="https://hook.eu1.make.com/9otimr9gder4hhqb5mlbfh3fql6qqhxj" method="POST">
         <input type="hidden" name="landing" value="Biglietto - Vuoi vendere /check/" />
         <input type="hidden" name="_subject" value="Nuova richiesta sopralluogo dal biglietto (/check/)" />
         <input type="hidden" name="utm_source" id="utm_source" />
@@ -300,9 +300,9 @@ h3{margin:0 0 6px;font-size:18px}
 <script>
 (function(){var p=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign'].forEach(function(k){var e=document.getElementById(k);if(e&&p.get(k))e.value=p.get(k);});
 var f=document.getElementById('checkForm');if(!f||!window.fetch)return;f.addEventListener('submit',function(ev){ev.preventDefault();var b=f.querySelector('button');b.disabled=true;
-fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){if(r.ok){f.style.display='none';document.getElementById('checkOk').style.display='block';}else{b.disabled=false;f.submit();}}).catch(function(){b.disabled=false;f.submit();});});})();
+(window.mpSendLead?window.mpSendLead(f):fetch(f.action,{method:'POST',body:new FormData(f)})).then(function(r){if(r.ok){f.style.display='none';document.getElementById('checkOk').style.display='block';}else{b.disabled=false;alert('Invio non riuscito. Scrivimi su WhatsApp: 351 458 1993');}}).catch(function(){b.disabled=false;alert('Invio non riuscito. Scrivimi su WhatsApp: 351 458 1993');});});})();
 </script>
 <script src="/assets/site-nav.js?v=20261009" defer></script>
-<script src="/assets/analytics.js?v=20261002i" defer></script>
+<script src="/assets/analytics.js?v=20261219" defer></script>
 </body>
 </html>

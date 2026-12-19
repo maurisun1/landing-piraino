@@ -171,7 +171,7 @@ def build(city: dict) -> str:
         <li>Nessun obbligo di incarico al primo contatto</li>
       </ul>
     </div>
-    <form class="form-card seller-form-card reveal" action="https://formspree.io/f/mvzlgeqb" method="POST" id="leadForm">
+    <form class="form-card seller-form-card reveal" action="https://hook.eu1.make.com/9otimr9gder4hhqb5mlbfh3fql6qqhxj" method="POST" id="leadForm">
       <input type="hidden" name="_subject" value="Valutazione casa {esc(name)}" />
       <input type="hidden" name="lead_type" value="valutazione" />
       <input type="hidden" name="landing" value="/valutazione-casa-{esc(slug)}/" />

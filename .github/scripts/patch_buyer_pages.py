@@ -68,7 +68,7 @@ ROOT = Path(__file__).resolve().parents[2]
 STYLE_TEMPLATE = ROOT / "comprare-casa-bergamo" / "index.html"
 
 COMMON = {
-    "formspree": "https://formspree.io/f/mvzlgeqb",
+    "formspree": "https://hook.eu1.make.com/9otimr9gder4hhqb5mlbfh3fql6qqhxj",
     "wa": "393514581993",
     "email": "maurizio.piraino@remax.it",
     "instagram": "https://www.instagram.com/mauriziopiraino.it",

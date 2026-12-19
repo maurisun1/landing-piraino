@@ -184,16 +184,46 @@
     document.body.appendChild(banner);
   }
 
-  /* ---- Moduli Formspree: anti-spam + invio senza lasciare il sito ---- */
-  function isFormspree(form) {
-    return form && form.tagName === 'FORM' && /formspree\.io/i.test(form.getAttribute('action') || '');
+  /* ---- Moduli contatto: anti-spam + invio a Make senza lasciare il sito ---- */
+  var LEAD_HOOK = 'https://hook.eu1.make.com/9otimr9gder4hhqb5mlbfh3fql6qqhxj';
+  var LEAD_KNOWN = ['landing', 'intento', 'nome', 'telefono', 'email', 'zona', 'tipologia', 'superficie',
+    'budget', 'tempistiche', 'messaggio', 'privacy'];
+  var LEAD_SKIP = ['_subject', '_gotcha', 'button', 'submit'];
+
+  function isLeadForm(form) {
+    return form && form.tagName === 'FORM' && /hook\.eu1\.make\.com|formspree\.io/i.test(form.getAttribute('action') || '');
   }
+
+  function leadPayload(form) {
+    var fd = new FormData(form);
+    var out = { pagina: location.pathname, sito: 'mauriziopiraino.it' };
+    var extra = [];
+    fd.forEach(function (value, key) {
+      if (typeof value !== 'string') return;
+      value = value.trim();
+      if (key === '_gotcha') { if (value) out.hp = value; return; }
+      if (!value || LEAD_SKIP.indexOf(key) !== -1) return;
+      if (LEAD_KNOWN.indexOf(key) !== -1) { out[key] = out[key] ? out[key] + ', ' + value : value; return; }
+      extra.push(key + ': ' + value);
+    });
+    if (extra.length) out.altro = extra.join(' | ');
+    return out;
+  }
+
+  // Usata anche da script di pagina (es. /check/)
+  window.mpSendLead = function (form) {
+    return fetch(LEAD_HOOK, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(leadPayload(form))
+    });
+  };
 
   function addHoneypots() {
     var forms = document.querySelectorAll('form');
     for (var i = 0; i < forms.length; i++) {
       var f = forms[i];
-      if (!isFormspree(f) || f.querySelector('input[name="_gotcha"]')) continue;
+      if (!isLeadForm(f) || f.querySelector('input[name="_gotcha"]')) continue;
       var hp = document.createElement('input');
       hp.type = 'text';
       hp.name = '_gotcha';
@@ -209,15 +239,11 @@
     // Fase "bubble": se un altro script ha già gestito l'invio (preventDefault), non intervenire.
     document.addEventListener('submit', function (e) {
       var form = e.target;
-      if (!isFormspree(form) || e.defaultPrevented) return;
+      if (!isLeadForm(form) || e.defaultPrevented) return;
       e.preventDefault();
       var btn = form.querySelector('[type="submit"]');
       if (btn) btn.disabled = true;
-      fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { Accept: 'application/json' }
-      })
+      window.mpSendLead(form)
         .then(function (res) {
           if (!res.ok) throw new Error('submit failed');
           window.setTimeout(function () {
