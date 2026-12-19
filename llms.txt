@@ -51,7 +51,7 @@
   (negozi, uffici, laboratori, capannoni, immobili a reddito — vendita, locazione, ricerca)
 
 ### Sviluppo immobiliare (distinto dai commerciali)
-- Hub Dalla Mappa al Rogito: https://mauriziopiraino.it/sviluppo-immobiliare/
+- Hub Dalla Mappa al Rogito: https://dallamappaalrogito.it/
 
 ## Servizi
 

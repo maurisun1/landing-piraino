@@ -23,6 +23,359 @@
   status = 301
   force = true
 
+
+# Ex pagine segnaposto (meta refresh su GitHub Pages) -> redirect 301 veri
+[[redirects]]
+  from = "/de/bergamo"
+  to = "https://mauriziopiraino.it/bergamo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/bergamo/"
+  to = "https://mauriziopiraino.it/bergamo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/cremona"
+  to = "https://mauriziopiraino.it/cremona/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/cremona/"
+  to = "https://mauriziopiraino.it/cremona/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-bergamo"
+  to = "https://mauriziopiraino.it/en/buy-home-bergamo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-bergamo/"
+  to = "https://mauriziopiraino.it/en/buy-home-bergamo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-cremona"
+  to = "https://mauriziopiraino.it/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-cremona/"
+  to = "https://mauriziopiraino.it/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-lodi"
+  to = "https://mauriziopiraino.it/en/buy-home-lodi/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-lodi/"
+  to = "https://mauriziopiraino.it/en/buy-home-lodi/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-mantova"
+  to = "https://mauriziopiraino.it/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-mantova/"
+  to = "https://mauriziopiraino.it/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-monza"
+  to = "https://mauriziopiraino.it/en/buy-home-monza/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-monza/"
+  to = "https://mauriziopiraino.it/en/buy-home-monza/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-pavia"
+  to = "https://mauriziopiraino.it/en/buy-home-pavia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-pavia/"
+  to = "https://mauriziopiraino.it/en/buy-home-pavia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-sondrio"
+  to = "https://mauriziopiraino.it/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/haus-kaufen-sondrio/"
+  to = "https://mauriziopiraino.it/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/lodi"
+  to = "https://mauriziopiraino.it/lodi/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/lodi/"
+  to = "https://mauriziopiraino.it/lodi/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/mantova"
+  to = "https://mauriziopiraino.it/mantova/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/mantova/"
+  to = "https://mauriziopiraino.it/mantova/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/monza"
+  to = "https://mauriziopiraino.it/monza/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/monza/"
+  to = "https://mauriziopiraino.it/monza/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/pavia"
+  to = "https://mauriziopiraino.it/pavia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/pavia/"
+  to = "https://mauriziopiraino.it/pavia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/sondrio"
+  to = "https://mauriziopiraino.it/sondrio/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/de/sondrio/"
+  to = "https://mauriziopiraino.it/sondrio/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-bergamo"
+  to = "https://mauriziopiraino.it/en/buy-home-bergamo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-bergamo/"
+  to = "https://mauriziopiraino.it/en/buy-home-bergamo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-cremona"
+  to = "https://mauriziopiraino.it/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-cremona/"
+  to = "https://mauriziopiraino.it/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-lodi"
+  to = "https://mauriziopiraino.it/en/buy-home-lodi/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-lodi/"
+  to = "https://mauriziopiraino.it/en/buy-home-lodi/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-mantova"
+  to = "https://mauriziopiraino.it/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-mantova/"
+  to = "https://mauriziopiraino.it/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-monza"
+  to = "https://mauriziopiraino.it/en/buy-home-monza/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-monza/"
+  to = "https://mauriziopiraino.it/en/buy-home-monza/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-pavia"
+  to = "https://mauriziopiraino.it/en/buy-home-pavia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-pavia/"
+  to = "https://mauriziopiraino.it/en/buy-home-pavia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-sondrio"
+  to = "https://mauriziopiraino.it/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/acheter-maison-sondrio/"
+  to = "https://mauriziopiraino.it/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/bergamo"
+  to = "https://mauriziopiraino.it/bergamo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/bergamo/"
+  to = "https://mauriziopiraino.it/bergamo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/cremona"
+  to = "https://mauriziopiraino.it/cremona/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/cremona/"
+  to = "https://mauriziopiraino.it/cremona/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/lodi"
+  to = "https://mauriziopiraino.it/lodi/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/lodi/"
+  to = "https://mauriziopiraino.it/lodi/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/mantova"
+  to = "https://mauriziopiraino.it/mantova/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/mantova/"
+  to = "https://mauriziopiraino.it/mantova/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/monza"
+  to = "https://mauriziopiraino.it/monza/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/monza/"
+  to = "https://mauriziopiraino.it/monza/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/pavia"
+  to = "https://mauriziopiraino.it/pavia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/pavia/"
+  to = "https://mauriziopiraino.it/pavia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/sondrio"
+  to = "https://mauriziopiraino.it/sondrio/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/fr/sondrio/"
+  to = "https://mauriziopiraino.it/sondrio/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/guida-prezzi-mq-bergamo"
+  to = "https://valorecasatua.it/guide/prezzi-mq-bergamo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/guida-prezzi-mq-bergamo/"
+  to = "https://valorecasatua.it/guide/prezzi-mq-bergamo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/guida-prezzi-mq-brescia"
+  to = "https://valorecasatua.it/guide/prezzi-mq-brescia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/guida-prezzi-mq-brescia/"
+  to = "https://valorecasatua.it/guide/prezzi-mq-brescia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/guida-prezzi-mq-milano"
+  to = "https://valorecasatua.it/guide/prezzi-mq-milano/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/guida-prezzi-mq-milano/"
+  to = "https://valorecasatua.it/guide/prezzi-mq-milano/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/sviluppo-immobiliare/commercializzazione-cantieri"
+  to = "https://dallamappaalrogito.it/commercializzazione-nuove-costruzioni/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/sviluppo-immobiliare/commercializzazione-cantieri/"
+  to = "https://dallamappaalrogito.it/commercializzazione-nuove-costruzioni/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/sviluppo-immobiliare"
+  to = "https://dallamappaalrogito.it/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/sviluppo-immobiliare/"
+  to = "https://dallamappaalrogito.it/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/sviluppo-immobiliare/ricerca-aree-edificabili"
+  to = "https://dallamappaalrogito.it/aree-edificabili-costruttori/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/sviluppo-immobiliare/ricerca-aree-edificabili/"
+  to = "https://dallamappaalrogito.it/aree-edificabili-costruttori/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/sviluppo-immobiliare/vendere-terreno-edificabile"
+  to = "https://dallamappaalrogito.it/vendere-terreno-edificabile/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/sviluppo-immobiliare/vendere-terreno-edificabile/"
+  to = "https://dallamappaalrogito.it/vendere-terreno-edificabile/"
+  status = 301
+  force = true
+
 # Sicurezza su tutte le pagine (HSTS lo aggiunge Netlify)
 [[headers]]
   for = "/*"
