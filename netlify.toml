@@ -376,6 +376,169 @@
   status = 301
   force = true
 
+
+# Pagine in cinese rimosse (dic 2026) -> versioni inglesi
+[[redirects]]
+  from = "/zh/"
+  to = "/en/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh"
+  to = "/en/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/chu-shou-milan/"
+  to = "/en/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/chu-shou-milan"
+  to = "/en/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/chu-shou/"
+  to = "/en/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/chu-shou"
+  to = "/en/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-bergamo/"
+  to = "/en/buy-home-bergamo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-bergamo"
+  to = "/en/buy-home-bergamo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-brescia/"
+  to = "/en/buy-home-brescia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-brescia"
+  to = "/en/buy-home-brescia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-como/"
+  to = "/en/buy-home-como/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-como"
+  to = "/en/buy-home-como/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-cremona/"
+  to = "/en/buy-home-cremona/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-cremona"
+  to = "/en/buy-home-cremona/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-lecco/"
+  to = "/en/buy-home-lecco/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-lecco"
+  to = "/en/buy-home-lecco/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-lodi/"
+  to = "/en/buy-home-lodi/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-lodi"
+  to = "/en/buy-home-lodi/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-mantova/"
+  to = "/en/buy-home-mantova/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-mantova"
+  to = "/en/buy-home-mantova/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-milan/"
+  to = "/en/buy-home-milan/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-milan"
+  to = "/en/buy-home-milan/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-monza/"
+  to = "/en/buy-home-monza/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-monza"
+  to = "/en/buy-home-monza/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-pavia/"
+  to = "/en/buy-home-pavia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-pavia"
+  to = "/en/buy-home-pavia/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-sondrio/"
+  to = "/en/buy-home-sondrio/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-sondrio"
+  to = "/en/buy-home-sondrio/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-varese/"
+  to = "/en/buy-home-varese/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang-varese"
+  to = "/en/buy-home-varese/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang/"
+  to = "/en/buy-home/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/zh/mai-fang"
+  to = "/en/buy-home/"
+  status = 301
+  force = true
+
 # Sicurezza su tutte le pagine (HSTS lo aggiunge Netlify)
 [[headers]]
   for = "/*"
