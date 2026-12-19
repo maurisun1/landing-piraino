@@ -16,6 +16,13 @@
   status = 301
   force = true
 
+# indirizzo tecnico Netlify -> dominio vero (evita copie duplicate per Google)
+[[redirects]]
+  from = "https://mauriziopiraino.netlify.app/*"
+  to = "https://mauriziopiraino.it/:splat"
+  status = 301
+  force = true
+
 # Sicurezza su tutte le pagine (HSTS lo aggiunge Netlify)
 [[headers]]
   for = "/*"
