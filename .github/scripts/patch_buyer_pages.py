@@ -738,7 +738,7 @@ def build_body(cfg):
     </div>
     <div class="container footer-secondary">{footer_links(cfg)}</div>
   </footer>
-  <script src="/assets/buyer-landing.js" defer></script>
+  <script src="/assets/buyer-landing.js?v=20261219" defer></script>
   <script src="/assets/site-nav.js" defer></script>"""
 
 
