@@ -379,7 +379,7 @@
 
             <label>Superficie &mdash; <span id="mqShow">90 mq</span></label>
             <div class="slider-wrap">
-              <input type="range" min="20" max="300" step="5" value="90" id="mqR" oninput="onMqChange(this.value)" />
+              <input type="range" min="20" max="300" step="5" value="90" id="mqR" data-mp-input="onMqChange" />
               <span class="sv" id="mqV">90 mq</span>
             </div>
             <input type="hidden" name="superficie" id="mqVal" value="90 mq" />
@@ -387,14 +387,14 @@
             <label>Tipologia immobile</label>
             <input type="hidden" name="tipologia" id="tipologiaVal" value="Appartamento" />
             <div class="type-grid">
-              <div class="tcard on" data-v="Appartamento" onclick="setTipo(this)">Appartamento</div>
-              <div class="tcard" data-v="Attico / Mansarda" onclick="setTipo(this)">Attico / Mansarda</div>
-              <div class="tcard" data-v="Villa / Casa indipendente" onclick="setTipo(this)">Villa / Casa</div>
-              <div class="tcard" data-v="Rustico / Casale" onclick="setTipo(this)">Rustico / Casale</div>
+              <div class="tcard on" data-v="Appartamento" data-mp-click="setTipo">Appartamento</div>
+              <div class="tcard" data-v="Attico / Mansarda" data-mp-click="setTipo">Attico / Mansarda</div>
+              <div class="tcard" data-v="Villa / Casa indipendente" data-mp-click="setTipo">Villa / Casa</div>
+              <div class="tcard" data-v="Rustico / Casale" data-mp-click="setTipo">Rustico / Casale</div>
             </div>
 
             <div class="step-actions">
-              <button class="btn btn-red" type="button" onclick="nextFormStep()">Continua</button>
+              <button class="btn btn-red" type="button" data-mp-click="nextFormStep">Continua</button>
             </div>
           </div>
 
@@ -411,7 +411,7 @@
             <textarea id="messaggio" name="messaggio" placeholder="Es. piano, stato dell'immobile, box o giardino"></textarea>
 
             <div class="step-actions">
-              <button class="btn btn-outline-dark" type="button" onclick="prevFormStep()">Indietro</button>
+              <button class="btn btn-outline-dark" type="button" data-mp-click="prevFormStep">Indietro</button>
               <button class="btn btn-red" type="submit">Richiedi la mia analisi</button>
             </div>
           </div>
@@ -688,39 +688,7 @@
     </div>
 </footer>
 
-  <script>
-    function onMqChange(val){
-      document.getElementById('mqShow').textContent = val + ' mq';
-      document.getElementById('mqV').textContent = val + ' mq';
-      document.getElementById('mqVal').value = val + ' mq';
-    }
-    function setTipo(el){
-      document.querySelectorAll('.tcard').forEach(function(c){ c.classList.remove('on'); });
-      el.classList.add('on');
-      document.getElementById('tipologiaVal').value = el.dataset.v;
-    }
-    function nextFormStep(){
-      var zona = document.getElementById('zona');
-      if (!zona.value) {
-        zona.style.borderColor = 'var(--red)';
-        zona.focus();
-        return;
-      }
-      zona.style.borderColor = '';
-      document.getElementById('formStep1').classList.remove('active');
-      document.getElementById('formStep2').classList.add('active');
-      document.getElementById('fp1').classList.remove('active');
-      document.getElementById('fp2').classList.add('active');
-      document.getElementById('fpl').classList.add('active');
-    }
-    function prevFormStep(){
-      document.getElementById('formStep2').classList.remove('active');
-      document.getElementById('formStep1').classList.add('active');
-      document.getElementById('fp2').classList.remove('active');
-      document.getElementById('fp1').classList.add('active');
-      document.getElementById('fpl').classList.remove('active');
-    }
-  </script>
+  <script src="/assets/js/inline-a48a658d9b.js"></script>
 </div>
 <div class="seller-sticky-bar" role="region" aria-label="Azioni rapide">
     <div class="seller-sticky-inner">
@@ -731,5 +699,6 @@
   <script src="/assets/seller-sticky.js?v=20260724" defer></script>
   <script src="/assets/site-nav.js?v=20261009" defer></script>
   <script src="/assets/analytics.js?v=20261219b" defer></script>
+<script src="/assets/js/mp-actions.js?v=20261219"></script>
 </body>
 </html>

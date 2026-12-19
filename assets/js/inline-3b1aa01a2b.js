@@ -1,0 +1,3 @@
+(function(){var p=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign'].forEach(function(k){var e=document.getElementById(k);if(e&&p.get(k))e.value=p.get(k);});
+var f=document.getElementById('checkForm');if(!f||!window.fetch)return;f.addEventListener('submit',function(ev){ev.preventDefault();var b=f.querySelector('button');b.disabled=true;
+(window.mpSendLead?window.mpSendLead(f):fetch(f.action,{method:'POST',body:new FormData(f)})).then(function(r){if(r.ok){f.style.display='none';document.getElementById('checkOk').style.display='block';}else{b.disabled=false;alert('Invio non riuscito. Scrivimi su WhatsApp: 351 458 1993');}}).catch(function(){b.disabled=false;alert('Invio non riuscito. Scrivimi su WhatsApp: 351 458 1993');});});})();

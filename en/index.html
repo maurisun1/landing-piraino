@@ -987,9 +987,9 @@
             <p class="step-note">First: what do you need?</p>
             <label>Your goal</label>
             <div class="intent-grid" role="group" aria-label="Ihr Ziel">
-              <div class="intent-card on" data-v="Buy" onclick="setIntent(this)">Buy</div>
-              <div class="intent-card" data-v="Invest" onclick="setIntent(this)">Investment</div>
-              <div class="intent-card" data-v="Sell" onclick="setIntent(this)">Sell</div>
+              <div class="intent-card on" data-v="Buy" data-mp-click="setIntent">Buy</div>
+              <div class="intent-card" data-v="Invest" data-mp-click="setIntent">Investment</div>
+              <div class="intent-card" data-v="Sell" data-mp-click="setIntent">Sell</div>
             </div>
 
             <label for="zona">Area or municipality</label>
@@ -1138,7 +1138,7 @@
 
             <label>Size — <span id="mqShow">90 mq</span></label>
             <div class="slider-wrap">
-              <input type="range" min="20" max="300" step="5" value="90" id="mqR" oninput="onMqChange(this.value)" />
+              <input type="range" min="20" max="300" step="5" value="90" id="mqR" data-mp-input="onMqChange" />
               <span class="sv" id="mqV">90 mq</span>
             </div>
             <input type="hidden" name="superficie" id="mqVal" value="90 mq" />
@@ -1146,14 +1146,14 @@
             <label>Property type</label>
             <input type="hidden" name="tipologia" id="tipologiaVal" value="Apartment" />
             <div class="type-grid">
-              <div class="tcard on" data-v="Apartment" onclick="setTipo(this)">Apartment</div>
-              <div class="tcard" data-v="Penthouse / attic" onclick="setTipo(this)">Penthouse / attic</div>
-              <div class="tcard" data-v="Villa / house indipendente" onclick="setTipo(this)">Villa / house</div>
-              <div class="tcard" data-v="Locale commerciale" onclick="setTipo(this)">Commercial</div>
+              <div class="tcard on" data-v="Apartment" data-mp-click="setTipo">Apartment</div>
+              <div class="tcard" data-v="Penthouse / attic" data-mp-click="setTipo">Penthouse / attic</div>
+              <div class="tcard" data-v="Villa / house indipendente" data-mp-click="setTipo">Villa / house</div>
+              <div class="tcard" data-v="Locale commerciale" data-mp-click="setTipo">Commercial</div>
             </div>
 
             <div class="step-actions">
-              <button class="btn btn-red" type="button" onclick="nextFormStep()">Continue</button>
+              <button class="btn btn-red" type="button" data-mp-click="nextFormStep">Continue</button>
             </div>
           </div>
 
@@ -1171,7 +1171,7 @@
             <textarea id="messaggio" name="messaggio" placeholder="z. B. Etage, Zustand, Garage oder Garten"></textarea>
 
             <div class="step-actions">
-              <button class="btn btn-outline-dark" type="button" onclick="prevFormStep()">Back</button>
+              <button class="btn btn-outline-dark" type="button" data-mp-click="prevFormStep">Back</button>
               <button class="btn btn-red" type="submit">Meine Analyse anfordern</button>
             </div>
           </div>
@@ -1401,51 +1401,7 @@
     </div>
 </footer>
 
-  <script>
-    // ===== Form a 2 step (stile valorecasa.it) =====
-
-    function setIntent(el){
-      document.querySelectorAll('.intent-card').forEach(c => c.classList.remove('on'));
-      el.classList.add('on');
-      var i = document.getElementById('intentoVal');
-      if (i) i.value = el.getAttribute('data-v');
-    }
-
-    function onMqChange(val){
-      document.getElementById('mqShow').textContent = val + ' mq';
-      document.getElementById('mqV').textContent = val + ' mq';
-      document.getElementById('mqVal').value = val + ' mq';
-    }
-
-    function setTipo(el){
-      document.querySelectorAll('.tcard').forEach(function(c){ c.classList.remove('on'); });
-      el.classList.add('on');
-      document.getElementById('tipologiaVal').value = el.dataset.v;
-    }
-
-    function nextFormStep(){
-      var zona = document.getElementById('zona');
-      if (!zona.value) {
-        zona.style.borderColor = 'var(--red)';
-        zona.focus();
-        return;
-      }
-      zona.style.borderColor = '';
-      document.getElementById('formStep1').classList.remove('active');
-      document.getElementById('formStep2').classList.add('active');
-      document.getElementById('fp1').classList.remove('active');
-      document.getElementById('fp2').classList.add('active');
-      document.getElementById('fpl').classList.add('active');
-    }
-
-    function prevFormStep(){
-      document.getElementById('formStep2').classList.remove('active');
-      document.getElementById('formStep1').classList.add('active');
-      document.getElementById('fp2').classList.remove('active');
-      document.getElementById('fp1').classList.add('active');
-      document.getElementById('fpl').classList.remove('active');
-    }
-  </script>
+  <script src="/assets/js/inline-b7124f99f5.js"></script>
 </div>
 <div class="seller-sticky-bar" role="region" aria-label="Quick actions">
     <div class="seller-sticky-inner">
@@ -1456,5 +1412,6 @@
   <script src="/assets/seller-sticky.js?v=20260724" defer></script>
   <script src="/assets/site-nav.js?v=20261009" defer></script>
   <script src="/assets/analytics.js?v=20261219b" defer></script>
+<script src="/assets/js/mp-actions.js?v=20261219"></script>
 </body>
 </html>
