@@ -306,23 +306,33 @@
   status = 301
   force = true
 [[redirects]]
+  from = "/guida-prezzi-mq-milano"
+  to = "/vendere-casa-milano/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/guida-prezzi-mq-milano/"
+  to = "/vendere-casa-milano/"
+  status = 301
+  force = true
+[[redirects]]
   from = "/guida-prezzi-mq-bergamo"
-  to = "https://valorecasatua.it/guide/prezzi-mq-bergamo/"
+  to = "/bergamo/"
   status = 301
   force = true
 [[redirects]]
   from = "/guida-prezzi-mq-bergamo/"
-  to = "https://valorecasatua.it/guide/prezzi-mq-bergamo/"
+  to = "/bergamo/"
   status = 301
   force = true
 [[redirects]]
   from = "/guida-prezzi-mq-brescia"
-  to = "https://valorecasatua.it/guide/prezzi-mq-brescia/"
+  to = "/brescia/"
   status = 301
   force = true
 [[redirects]]
   from = "/guida-prezzi-mq-brescia/"
-  to = "https://valorecasatua.it/guide/prezzi-mq-brescia/"
+  to = "/brescia/"
   status = 301
   force = true
 [[redirects]]

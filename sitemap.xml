@@ -633,10 +633,4 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://mauriziopiraino.it/immobili/attico-gorno/" />
   </url>
-  <url>
-    <loc>https://mauriziopiraino.it/guida-prezzi-mq-milano/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
 </urlset>
