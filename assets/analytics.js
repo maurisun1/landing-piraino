@@ -246,8 +246,10 @@
       window.mpSendLead(form)
         .then(function (res) {
           if (!res.ok) throw new Error('submit failed');
+          var dest = form.getAttribute('data-redirect') || '/grazie/';
+          if (!/^\/[a-z0-9\-\/]*$/i.test(dest)) dest = '/grazie/';
           window.setTimeout(function () {
-            window.location.href = '/grazie/';
+            window.location.href = dest;
           }, 300);
         })
         .catch(function () {
