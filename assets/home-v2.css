@@ -188,6 +188,6 @@ section{padding:88px 0}
 .links-list a{font-weight:600;text-decoration:none}
 @media (max-width:760px){.sub{font-size:22px;margin-top:40px}.band h2{font-size:24px}.portrait.photo{max-width:100%}}
 .bg-white .box{background:var(--ivory)}
-.hero-img.wide{flex:1 1 460px}
+.hero-img.wide{flex:1 1 380px}
 .factors{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 @media (max-width:760px){.factors{grid-template-columns:1fr 1fr;gap:10px}.factors .mini{padding:14px}.factors .mini h3{font-size:16px}.factors .mini p{font-size:14px}.hero-img.wide{flex-basis:100%}}
