@@ -191,3 +191,28 @@ section{padding:88px 0}
 .hero-img.wide{flex:1 1 380px}
 .factors{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 @media (max-width:760px){.factors{grid-template-columns:1fr 1fr;gap:10px}.factors .mini{padding:14px}.factors .mini h3{font-size:16px}.factors .mini p{font-size:14px}.hero-img.wide{flex-basis:100%}}
+.split .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.split-txt{flex:999 1 480px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.split-txt p{margin:0;font-size:17px;color:var(--text)}
+.split-txt ul{margin:0;padding-left:20px;color:var(--text);columns:2;column-gap:28px}
+.split-txt li{margin-bottom:6px;break-inside:avoid}
+.split-img{flex:1 1 340px;min-width:0}
+.split-img img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.split.rev .split-img{order:-1}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:32px}
+.gallery a{display:block;border-radius:6px;overflow:hidden;aspect-ratio:4/3;background:#E9E4DA}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.gallery a:hover img{transform:scale(1.03)}
+.gallery a:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.price{font-family:'Playfair Display',Georgia,serif;font-size:40px;font-weight:600;color:var(--navy);line-height:1}
+.specs .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px 32px}
+.specs span{display:flex;flex-direction:column;font-size:14px;color:#C3CEDD;text-transform:uppercase;letter-spacing:.1em}
+.specs strong{font-family:'Playfair Display',Georgia,serif;font-size:24px;color:#fff;text-transform:none;letter-spacing:0;font-weight:600}
+.legal{font-size:14px;color:var(--muted);margin-top:24px}
+.timeline{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.timeline li{border-top:2px solid var(--gold);padding-top:18px;display:flex;flex-direction:column;gap:8px}
+.timeline .yr{font-family:'Playfair Display',Georgia,serif;color:var(--gold-dark);font-size:22px}
+.timeline strong{color:var(--navy);font-size:19px}
+.timeline p{margin:0;color:var(--text);font-size:16px}
+.thanks{padding:96px 0;min-height:60vh}
+@media (max-width:760px){.split-txt ul{columns:1}.gallery{grid-template-columns:1fr 1fr}.price{font-size:32px}}
