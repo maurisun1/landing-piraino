@@ -104,6 +104,23 @@ section{padding:88px 0}
 .cform .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
 .cform .row span{font-size:13px;color:var(--muted)}
 
+/* intro, faq, zone */
+.intro{margin:16px 0 0;font-size:18px;color:var(--text);max-width:720px}
+.narrow{max-width:880px}
+.faqs{margin-top:32px;display:flex;flex-direction:column;gap:12px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:8px;padding:0 24px}
+.faq summary{cursor:pointer;list-style:none;padding:20px 32px 20px 0;font-weight:600;font-size:18px;color:var(--navy);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:0;top:16px;font-size:24px;color:var(--gold-dark)}
+.faq[open] summary:after{content:"–"}
+.faq p{margin:0 0 20px;color:var(--text)}
+.zones{padding:64px 0}
+.zone-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:32px;margin-top:28px}
+.zone-grid h3{font-size:20px;color:var(--navy);margin-bottom:8px}
+.zone-grid p{margin:0 0 12px;line-height:1.9;color:var(--muted)}
+.zone-grid p a{color:var(--navy);text-decoration:none;border-bottom:1px solid var(--line)}
+.zone-grid p a:hover{border-color:var(--navy)}
+
 /* footer */
 .ft{background:var(--navy-3);color:#C3CEDD;padding:40px 0;font-size:14px;line-height:1.7}
 .ft .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
