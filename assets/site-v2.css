@@ -8,8 +8,8 @@ body{background:var(--v2-ivory)}
 .remax-stripe,.site-chrome .remax-stripe{background:var(--v2-gold)!important;height:2px}
 .site-header{background:#fff!important;border-bottom:1px solid var(--v2-line)!important;box-shadow:none!important}
 .remax-nav-badge{display:none!important}
-.brand-wrap .brand{color:var(--v2-navy)!important;display:inline-flex;flex-direction:column;line-height:1.05}
-.brand-wrap .brand::after{content:"Agente immobiliare";font-family:'Source Sans 3',system-ui,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--v2-gold-dark);font-weight:600;margin-top:3px}
+.site-header a.brand{color:var(--v2-navy)!important;display:inline-flex;flex-direction:column;line-height:1.05}
+.site-header a.brand::after{content:"Agente immobiliare";font-family:'Source Sans 3',system-ui,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--v2-gold-dark);font-weight:600;margin-top:3px}
 .nav-links a{color:var(--v2-navy)!important;background:transparent!important;border-color:transparent!important;box-shadow:none!important}
 .nav-links a:hover{color:var(--v2-navy2)!important;text-decoration:underline;text-underline-offset:4px}
 .nav-links a.nav-cta,.nav-links .btn{background:var(--v2-navy)!important;color:#fff!important;border-radius:6px!important;text-decoration:none!important}
@@ -27,3 +27,8 @@ main h2,.section-head h2{color:var(--v2-navy)}
 .dual-path{border-top-color:var(--v2-gold)!important;border-bottom-color:var(--v2-navy)!important}
 .nav-links a[aria-current],.nav-links a.active{color:var(--v2-gold-dark)!important}
 .site-header .brand,.site-header a.brand{color:var(--v2-navy)!important;text-decoration:none!important}
+.site-nav .brand-wrap{flex-shrink:0;min-width:max-content;margin-right:18px}
+@media (min-width:981px) and (max-width:1220px){.nav-links .nav-link-soft,.nav-links .nav-path-sep,.nav-group-info .nav-group-links a:nth-child(n+3){display:none!important}}
+@media (min-width:981px) and (max-width:1080px){.nav-group-info .nav-group-links a:nth-child(2){display:none!important}}
+.site-header .brand-name{color:var(--v2-navy)!important}
+.site-header .nav-links a:not(:hover){text-decoration:none!important}
