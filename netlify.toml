@@ -326,16 +326,6 @@
   status = 301
   force = true
 [[redirects]]
-  from = "/guida-prezzi-mq-milano"
-  to = "https://valorecasatua.it/guide/prezzi-mq-milano/"
-  status = 301
-  force = true
-[[redirects]]
-  from = "/guida-prezzi-mq-milano/"
-  to = "https://valorecasatua.it/guide/prezzi-mq-milano/"
-  status = 301
-  force = true
-[[redirects]]
   from = "/sviluppo-immobiliare/commercializzazione-cantieri"
   to = "https://dallamappaalrogito.it/commercializzazione-nuove-costruzioni/"
   status = 301
